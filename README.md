@@ -15,8 +15,7 @@ Current MHS solutions depend on accessing specific completion graph labels throu
 ## Timeline
 
 ### 2026 Summer Semester
-| Month | Milestones |
-| :--- | :--- |
+
 | **December** | Basic framework; introduction to DL and the tableau algorithm |
 | **January** | Introduction to DL and MHS; literature study |
 | **February** | Introduction to DL, MHS, and the OWL API |
@@ -25,8 +24,7 @@ Current MHS solutions depend on accessing specific completion graph labels throu
 | **May** | Thesis skeleton creation and initial testing |
 
 ### 2026 Winter Semester
-| Month | Milestones |
-| :--- | :--- |
+
 | **August** | Implemented reasoner testing (AAA vs. Pellet, negation vs. non-negation); fixed CATS timeout bug |
 | **September** | Added switches and README updates in CATS; comparative evaluation of Pellet vs. JFact (memory and speed graphs); investigated Pellet memory issues |
 | **October** | Comparative evaluation of Pellet vs. JFact (memory and speed graphs); analyzed timeout vs. depth limits; investigated memory leaks; fixed CATS logging bugs and updated logging, switches, and README |
