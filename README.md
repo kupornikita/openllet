@@ -1,18 +1,19 @@
-Extending MHS-Based Abduction in DLs through OWL API Integration
------------------------------------------------
-## Master Thesis
-## Kupor Mykyta
+# Master Thesis
 
-<div>
-    <img src="https://volby.fmph.uniba.sk/static/FMFI_logo.png" width="50%"/>
-</div>
+# Extending MHS-Based Abduction in DLs through OWL API Integration
+
+## Kupor Mykyta
 
 
 Important links:
 
-[Master Thesis PDF](https://www.youtube.com/)
+[Master Thesis PDF](https://github.com/kupornikita/openllet/blob/integration/LaTex_Diplomova_Praca__1_.pdf)
+
+[Presentation PDF](https://github.com/kupornikita/openllet/blob/integration/Extending%20MHS-Based%20Abduction%20in%20DLs%20through%20OWL%20API%20Integration.pdf)
 
 [CATS tool](https://github.com/Comenius-Abduction-Team/CATS-Abduction-Solver/tree/main/in)
+
+[Openllet DL Reasoner](https://github.com/kupornikita/openllet)
 
 --------------------------------
 Integration of the OWLKnowledgeExplorerReasoner into Openllet
@@ -55,3 +56,8 @@ TODO:
 1) Comparative evaluation.
 2) Possible FaCT++ integration
 3) Diploma Thesis writing.
+
+<div>
+    <img src="https://volby.fmph.uniba.sk/static/FMFI_logo.png" width="40%"/>
+</div>
+
