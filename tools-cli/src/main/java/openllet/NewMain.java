@@ -23,7 +23,7 @@ public class NewMain {
         OWLOntology ontology = ontologyManager.loadOntologyFromOntologyDocument(ontologyFile);
         OpenlletReasonerFactory reasonerFactory = new OpenlletReasonerFactory();
         OpenlletReasoner reasoner = reasonerFactory.createReasoner(ontology);
-        OWLKnowledgeExplorerReasoner keReasoner = (OWLKnowledgeExplorerReasoner) reasoner;
+        OWLKnowledgeExplorerReasoner keReasoner = (OWLKnowledgFeExplorerReasoner) reasoner;
 
 
 

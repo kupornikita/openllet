@@ -49,26 +49,38 @@
 			<artifactId>jaxb-api</artifactId>
 		</dependency>
 	</dependencies>
-
-
-<!-- TODO find the correct way to activate this plugin.
-	<build>
-		<plugins>
+    <build>
+        <plugins>
             <plugin>
-                <groupId>org.codehaus.mojo</groupId>
-                <artifactId>javacc-maven-plugin</artifactId>
-                <version>2.6.1</version>
-                <executions>
-                    <execution> Why is this not supported ?
-                        <id>javacc</id>
-                        <phase>generate-sources</phase>
-                        <goals>
-                            <goal>javacc</goal>
-                        </goals>
-                    </execution>
-                </executions>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <configuration>
+                    <source>16</source>
+                    <target>16</target>
+                </configuration>
             </plugin>
-		</plugins>
-	</build>
--->
+        </plugins>
+    </build>
+
+
+    <!-- TODO find the correct way to activate this plugin.
+        <build>
+            <plugins>
+                <plugin>
+                    <groupId>org.codehaus.mojo</groupId>
+                    <artifactId>javacc-maven-plugin</artifactId>
+                    <version>2.6.1</version>
+                    <executions>
+                        <execution> Why is this not supported ?
+                            <id>javacc</id>
+                            <phase>generate-sources</phase>
+                            <goals>
+                                <goal>javacc</goal>
+                            </goals>
+                        </execution>
+                    </executions>
+                </plugin>
+            </plugins>
+        </build>
+    -->
 </project>
